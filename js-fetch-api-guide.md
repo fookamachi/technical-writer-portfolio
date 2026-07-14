@@ -12,9 +12,9 @@ This guide covers the basic usage patterns needed for real-world API interaction
 
 - [Basic Syntax](#basic-syntax)
 
-- [GET Requests](#get-requests)
+- [GET Request](#get-request)
 
-- [POST Requests](#post-requests)
+- [POST Request](#post-request)
 
 - [Handling Responses](#handling-responses)
 
