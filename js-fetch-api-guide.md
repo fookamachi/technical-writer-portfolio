@@ -10,12 +10,12 @@ This guide covers the basic usage patterns needed for real-world API interaction
 
 ## Table of Contents
 
-- Basic Syntax
-- GET Requests
-- POST Requests
-- Handling Responses
-- Error Handling
-- Best Practices
+- [Basic Syntax](#basic-syntax)
+- [GET Requests](#get-requests)
+- [POST Requests](#post-requests)
+- [Handling Responses](#handling-responses)
+- [Error Handling](#error-handling)
+- [Best Practices](#best-practices)
 
 ---
 
