@@ -19,7 +19,6 @@
 • UX writing for interfaces  
 • Structured content design  
 • Version control documentation (Git-based workflows)  
-• Basic frontend understanding (React, Next.js, TypeScript)  
 • UML / BPMN for system visualization  
 • English — B2 / C1
 
