@@ -4,7 +4,7 @@
 ### ✍️ About Me  
 🧾 Technical Writer focused on developer documentation and product content  
 🔧 Work closely with APIs, frontend systems, and developer tools  
-📚 «Transformed technical details into clear developer-focused docs: API references, deployment guides, and troubleshooting sections; maintained docs as code in Git  
+📚 Transformed technical details into clear developer-focused docs: API references, deployment guides, and troubleshooting sections; maintained docs as code in Git  
 🎯 Goal: grow into Senior Technical Writer / Documentation Engineer  
 🤝 Interested in product teams, API platforms, and developer experience (DX)  
 
