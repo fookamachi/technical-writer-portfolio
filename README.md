@@ -34,6 +34,15 @@ I'm currently expanding my technical skills and building a portfolio of document
 - Organized content using Google Docs, Notion, and Miro.
 - Collaborated with methodologists and technical specialists.
 
+**🚀 Independent Projects & Professional Development**  
+*April 2026 – Present*
+
+- Developing a technical writing portfolio on GitHub, including documentation for Weather API, JavaScript Fetch API, and GitHub Pages.
+- Practicing API documentation: describing endpoints, request parameters, response structures, and error handling.
+- Expanding practical knowledge of JavaScript, HTTP, JSON, REST APIs, and browser developer tools.
+- Exploring documentation workflows, Markdown, Git, and Docs-as-Code practices.
+- Developing educational content and improving skills in structuring and explaining technical information.
+
 ### 🛠️ Technical Skills & Tools
 
 <p>
