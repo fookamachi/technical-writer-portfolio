@@ -1,4 +1,4 @@
-## Hi there, I'm Artem Khannanov 👋
+## Hi there, I'm Artem 🌵
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Comic+Sans+MS&duration=3000&pause=1000&color=487CC2&background=81FF9900&width=600&lines=Digital+Content+Specialist;Technical+Writing+%7C+Web+Technologies;Creating+Clear+and+Useful+Documentation" />
